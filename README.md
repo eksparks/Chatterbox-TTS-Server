@@ -128,6 +128,10 @@ This server application enhances the underlying `chatterbox-tts` engine with the
     *   🔌 NVIDIA GPU acceleration with Container Toolkit integration.
     *   💾 Persistent volumes for models (HF cache), custom voices, outputs, logs, and config.
     *   🚀 One-command setup and deployment (`docker compose up -d`).
+    *   💻 CPU-only deployment supported via `docker compose -f docker-compose-cpu.yml up -d`.
+    *   🔧 Build arguments allow selecting runtime (NVIDIA or CPU) via `RUNTIME` arg.
+    *   🚀 Faster Hugging Face downloads with `HF_HUB_ENABLE_HF_TRANSFER=1`.
+    *   🔄 Automatic container restarts with `restart: unless-stopped`.
 
 ## 🔩 System Prerequisites
 
